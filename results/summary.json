@@ -1,0 +1,43 @@
+{
+  "source_rows": {
+    "incheon": 76464,
+    "seoul_all_lines": 336952
+  },
+  "seoul_monthly_source_rows": {
+    "202501": 19129,
+    "202502": 17277,
+    "202503": 19122,
+    "202504": 18515,
+    "202505": 19139,
+    "202506": 18513,
+    "202507": 19131,
+    "202508": 19133,
+    "202509": 18504,
+    "202510": 19127,
+    "202511": 18511,
+    "202512": 19131,
+    "202601": 19141,
+    "202602": 17280,
+    "202603": 19134,
+    "202604": 18522,
+    "202605": 19131,
+    "202606": 18512
+  },
+  "retained": {
+    "incheon": 546,
+    "suin": 546
+  },
+  "common_start": "2025-01-01",
+  "common_end": "2026-06-30",
+  "common_dates": 546,
+  "duplicate_dates": 0,
+  "missing_dates": 0,
+  "train_first_feature_day": "2025-01-29",
+  "train_last_day": "2026-03-31",
+  "train_days_per_line": 427,
+  "test_first_day": "2026-04-01",
+  "test_last_day": "2026-06-30",
+  "test_days_per_line": 91,
+  "forest_max_depth": 8,
+  "forest_min_leaf": 3
+}
